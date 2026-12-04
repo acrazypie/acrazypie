@@ -1,25 +1,27 @@
-<p align="center"><a href="https://egenesio.com"><img width="45%" alt="Ciao! I'mElisa I do things here and there" src="./assets/gh-header.png" /></a></p>
+<p align="center">
+  <a href="https://egenesio.com">
+    <img width="45%" alt="Ciao! I'm Elisa, I do things here and there" src="./assets/gh-header.png" />
+  </a>
+</p>
+
+<p align="center"><em>overconfident, deluded deramer and nerd</em></p>
 
 <br />
 
-*overconfident deluded deramer and nerd*
+## About me
 
-**About me**
-
-- 📍 Italy
-
+- 📍 Based in Italy
 - 💻 Small projects and random stuff
+- 🧠 Always curious. I learn by mistake, but with style
+- 🔗 Website: [egenesio.com](https://egenesio.com)
+- 💬 Ask me anything in [Issues](https://github.com/acrazypie/acrazypie/issues)
 
-- 🧠 Always curious, I learn by mistake but with style
+## Tech I use
 
-- 💬 Ask me about anything [here](https://github.com/acrazypie/acrazypie/issues)
-
-- 🔗 My website is at [egenesio.com](https://egenesio.com)
-
-<p align="center"><img width="18%" alt="Chameleon mascot" src="./assets/stegano.png" /></p>
-
-<code><img height="30" alt="docker" src="https://raw.githubusercontent.com/github/explore/main/topics/docker/docker.png"></code>
-<code><img height="30" alt="python" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png"></code>
-<code><img height="30" alt="javascript" src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png"></code>
-<code><img height="30" alt="git" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png"></code>
-<code><img height="30" alt="linux" src="https://raw.githubusercontent.com/github/explore/main/topics/linux/linux.png"></code>    
+<p>
+  <img height="30" alt="docker" src="https://raw.githubusercontent.com/github/explore/main/topics/docker/docker.png" />
+  <img height="30" alt="python" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png" />
+  <img height="30" alt="javascript" src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" />
+  <img height="30" alt="git" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" />
+  <img height="30" alt="linux" src="https://raw.githubusercontent.com/github/explore/main/topics/linux/linux.png" />
+</p>
