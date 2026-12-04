@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://egenesio.com"><img alt="Website" src="https://img.shields.io/badge/website-egenesio.com-2b6e4f?style=for-the-badge" /></a>
-  <a href="https://github.com/acrazypie/acrazypie/issues"><img alt="Ask me anything" src="https://img.shields.io/badge/ask%20me-anything-ff6b9d?style=for-the-badge" /></a>
+  <a href="https://egenesio.com"><img alt="Website: egenesio.com" src="./assets/badge-website.svg" /></a>
+  <a href="https://github.com/acrazypie/acrazypie/issues"><img alt="Ask me anything" src="./assets/badge-ask.svg" /></a>
 </p>
 
 ---
