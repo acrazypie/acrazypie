@@ -16,6 +16,7 @@
 
 - 🔗 My website is at [egenesio.com](https://egenesio.com)
 
+<p align="center"><img width="18%" alt="Chameleon mascot" src="./assets/stegano.png" /></p>
 
 <code><img height="30" alt="docker" src="https://raw.githubusercontent.com/github/explore/main/topics/docker/docker.png"></code>
 <code><img height="30" alt="python" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png"></code>
