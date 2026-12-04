@@ -15,30 +15,34 @@
 
 ---
 
-### 👋 About me
+### 👋 Who I am
 
-- 📍 Based in Italy
-- 💻 I build small projects and random stuff, mostly for fun and to learn
-- 🧠 Always curious. I learn by making mistakes, but with style
-- 💬 Ask me about anything in [my issues](https://github.com/acrazypie/acrazypie/issues)
-- 🔗 My website lives at [egenesio.com](https://egenesio.com)
+I'm Elisa, based in Italy, and I'm a trans woman. I write code for fun, for learning, and
+because I like making small things that work. I'm always curious, I learn by breaking things,
+and I'm happy to talk about any of it in [my issues](https://github.com/acrazypie/acrazypie/issues).
 
 ---
 
-### 🛠️ Tools I use
+### 🧩 What I'm working on
 
-<p>
-  <img height="30" alt="docker" src="https://raw.githubusercontent.com/github/explore/main/topics/docker/docker.png" />
-  <img height="30" alt="python" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png" />
-  <img height="30" alt="javascript" src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" />
-  <img height="30" alt="git" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" />
-  <img height="30" alt="linux" src="https://raw.githubusercontent.com/github/explore/main/topics/linux/linux.png" />
-</p>
+- 📱 **[sudoku-mobile](https://github.com/acrazypie/sudoku-mobile)**: iOS and Android apps for the Sudoku web game, built with Capacitor
+- 🎵 **[hints](https://github.com/acrazypie/hints)**: music recommendations from the files you already own, terminal app first
+- 📝 **[wayl](https://github.com/acrazypie/wayl)**: a small social music log
+- 🔢 **[sudoku.js](https://github.com/acrazypie/sudoku.js)**: a Sudoku puzzle generator and solver library
+
+---
+
+### 🛠️ What I can do
+
+- **Languages:** Python, JavaScript, TypeScript, HTML and CSS
+- **Mobile:** turning web apps into iOS and Android apps with Capacitor
+- **Backend:** small web services with Flask and SQLAlchemy
+- **Tooling:** Git, Docker and Linux, day to day
 
 ---
 
 ### 📫 Find me
 
 - 🌐 [egenesio.com](https://egenesio.com)
-- 🐙 [GitHub](https://github.com/acrazypie)
-- 🐞 [Open an issue](https://github.com/acrazypie/acrazypie/issues) if you want to chat
+- 💬 [Ask me anything in my issues](https://github.com/acrazypie/acrazypie/issues)
+- 📦 [All my repos](https://github.com/acrazypie?tab=repositories)
